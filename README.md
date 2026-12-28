@@ -66,6 +66,7 @@ Post consistently. Grow faster. Without spending all day on social.
 | Tool | What it does | Price |
 |------|-------------|-------|
 | [Buffer](https://buffer.com) | Schedule posts across all platforms from one dashboard | Free tier |
+| [Sofia](https://www.sofia-post.com/en) | Turn a product photo sent via WhatsApp into a caption and schedule the post | Free tier |
 | [Hootsuite](https://hootsuite.com) | Publish, engage, and analyze all social from one place | Free tier |
 | [Taplio](https://taplio.com) | LinkedIn growth on autopilot — scheduling + AI content | from $39/mo |
 | [Lately](https://lately.ai) | AI repurposes long content into social posts automatically | from $49/mo |
