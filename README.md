@@ -167,6 +167,7 @@ Video gets 3x more engagement. Here's how to make it without a studio.
 | [CapCut](https://capcut.com) | Auto-captions, templates, viral short-form editing | Free |
 | [Loom](https://loom.com) | Record product walkthroughs and customer onboarding videos | Free tier |
 | [Synthesia](https://synthesia.io) | Studio-quality explainer videos from a script | from $22/mo |
+| [GenPlenty](https://genplenty.com/) | Turn a product photo into a video ad draft and check the credit estimate before rendering | Paid |
 
 
 Free video stack: HeyGen (free) + ElevenLabs (free) + Opus Clip (free) + CapCut = professional video at $0
